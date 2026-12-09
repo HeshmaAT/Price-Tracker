@@ -6,6 +6,7 @@ use App\Enums\NotificationMethod;
 use App\Models\Product;
 use App\Models\ProductSubscription;
 use App\Models\User;
+use App\Services\ProductCache;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Validation\Rule;
@@ -29,7 +30,7 @@ class ProductDashboardController extends Controller
         ]);
     }
 
-    public function storeProduct(Request $request): RedirectResponse
+    public function storeProduct(Request $request, ProductCache $productCache): RedirectResponse
     {
         $validated = $request->validate([
             'name' => ['required', 'string', 'max:150'],
@@ -37,18 +38,19 @@ class ProductDashboardController extends Controller
             'price' => ['required', 'numeric', 'min:0', 'max:9999999999.99'],
         ]);
 
-        Product::query()->create($validated);
+        $product = Product::query()->create($validated);
+        $productCache->forget((int) $product->id);
 
         return to_route('dashboard')->with('status', 'Product added.');
     }
 
-    public function updatePrice(Request $request, Product $product): RedirectResponse
+    public function updatePrice(Request $request, Product $product, ProductCache $productCache): RedirectResponse
     {
         $validated = $request->validate([
             'price' => ['required', 'numeric', 'min:0', 'max:9999999999.99'],
         ]);
 
-        $product->update(['price' => $validated['price']]);
+        $productCache->updatePrice($product, $validated['price']);
 
         return to_route('dashboard')->with('status', 'Price updated.');
     }
