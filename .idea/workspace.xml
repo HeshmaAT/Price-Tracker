@@ -4,16 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d2f04849-73b8-4eaf-9fe5-4d9ca6aab3ee" name="Changes" comment="Preparation For Task">
-      <change beforePath="$PROJECT_DIR$/.idea/php.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/php.xml" afterDir="false" />
+    <list default="true" id="d2f04849-73b8-4eaf-9fe5-4d9ca6aab3ee" name="Changes" comment="Preparation Docker&amp;Some OF Migration For Task">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/Api/LoginController.php" beforeDir="false" afterPath="$PROJECT_DIR$/app/Http/Controllers/Api/LoginController.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/Models/User.php" beforeDir="false" afterPath="$PROJECT_DIR$/app/Models/User.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/bootstrap/app.php" beforeDir="false" afterPath="$PROJECT_DIR$/bootstrap/app.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/composer.json" beforeDir="false" afterPath="$PROJECT_DIR$/composer.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/composer.lock" beforeDir="false" afterPath="$PROJECT_DIR$/composer.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/database/factories/UserFactory.php" beforeDir="false" afterPath="$PROJECT_DIR$/database/factories/UserFactory.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/database/migrations/0001_01_01_000000_create_users_table.php" beforeDir="false" afterPath="$PROJECT_DIR$/database/migrations/0001_01_01_000000_create_users_table.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/database/seeders/DatabaseSeeder.php" beforeDir="false" afterPath="$PROJECT_DIR$/database/seeders/DatabaseSeeder.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/routes/web.php" beforeDir="false" afterPath="$PROJECT_DIR$/routes/web.php" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,6 +46,65 @@
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000003279547258" />
+      <entry key="MS500" value="1.0507898720002664" />
+      <entry key="S2" value="1.6752508711041028" />
+      <entry key="S5" value="2.5321370253692983" />
+      <entry key="S10" value="3.116397595603771" />
+      <entry key="S30" value="3.6631040426842514" />
+      <entry key="S60" value="3.8307993911609426" />
+      <entry key="M2" value="4.115782236322384" />
+      <entry key="M5" value="5.956680015486816" />
+      <entry key="M10" value="9.421450862706637" />
+      <entry key="M15" value="12.460789294378545" />
+      <entry key="M30" value="18.255908832358884" />
+      <entry key="H1" value="23.06869972072222" />
+      <entry key="H2" value="26.2146915759129" />
+      <entry key="H4" value="28.019291977058845" />
+      <entry key="D1" value="29.656891706720824" />
+      <entry key="W1" value="29.95065597348079" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9075194591960947" />
+      <entry key="MS500" value="1.0307995612870122" />
+      <entry key="S2" value="1.6678019507816615" />
+      <entry key="S5" value="2.5278381668746883" />
+      <entry key="S10" value="3.1138045093403317" />
+      <entry key="S30" value="3.6621023417729712" />
+      <entry key="S60" value="3.8302773226616043" />
+      <entry key="M2" value="4.115498834638422" />
+      <entry key="M5" value="5.956477902864098" />
+      <entry key="M10" value="9.42120732680746" />
+      <entry key="M15" value="12.460532114141147" />
+      <entry key="M30" value="18.25568896863985" />
+      <entry key="H1" value="23.06855248060186" />
+      <entry key="H2" value="26.214605936836673" />
+      <entry key="H4" value="28.019245740055556" />
+      <entry key="D1" value="29.656883486653072" />
+      <entry key="W1" value="29.95065478605716" />
+    </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="D:\xampp\php\php.exe">
     <include_path>
@@ -221,7 +276,7 @@
       <option name="presentableId" value="Default" />
       <updated>1796795782236</updated>
       <workItem from="1796795783825" duration="533000" />
-      <workItem from="1796796657707" duration="3074000" />
+      <workItem from="1796796657707" duration="5005000" />
     </task>
     <task id="LOCAL-00001" summary="Preparation For Task">
       <option name="closed" value="true" />
@@ -231,7 +286,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796797809648</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Preparation Docker&amp;Some OF Migration For Task">
+      <option name="closed" value="true" />
+      <created>1796799871922</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796799871922</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -239,6 +302,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Preparation For Task" />
-    <option name="LAST_COMMIT_MESSAGE" value="Preparation For Task" />
+    <MESSAGE value="Preparation Docker&amp;Some OF Migration For Task" />
+    <option name="LAST_COMMIT_MESSAGE" value="Preparation Docker&amp;Some OF Migration For Task" />
   </component>
 </project>
